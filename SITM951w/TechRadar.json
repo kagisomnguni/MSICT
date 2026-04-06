@@ -1,0 +1,161 @@
+{
+  "title": "Telco-Fintech Tech Radar - Q2 2026",
+  "companyContext": "Mid-sized South African Telco with Fintech arm | 1.8M subscribers | R18bn turnover | 10 years in operation",
+  "date": "April 2026",
+  "quadrants": ["Techniques", "Platforms", "Tools", "Languages & Frameworks"],
+  "rings": ["Adopt", "Trial", "Assess", "Hold"],
+  "blips": [
+    {
+      "name": "Continuous compliance",
+      "ring": "Adopt",
+      "quadrant": "Techniques",
+      "isNew": false,
+      "status": "moved in",
+      "description": "Policy-as-code, automated SBOMs and OSCAL are now default for ICASA, SARB, POPIA and FICA compliance."
+    },
+    {
+      "name": "Curated shared instructions for software teams",
+      "ring": "Adopt",
+      "quadrant": "Techniques",
+      "isNew": true,
+      "status": "new",
+      "description": "AGENTS.md files ensure consistent and auditable use of AI across network and fintech teams."
+    },
+    {
+      "name": "Using GenAI to understand legacy codebases",
+      "ring": "Adopt",
+      "quadrant": "Techniques",
+      "isNew": false,
+      "status": "moved in",
+      "description": "Critical for safely modernising 10-year-old OSS/BSS and core fintech systems."
+    },
+    {
+      "name": "Pre-commit hooks",
+      "ring": "Adopt",
+      "quadrant": "Techniques",
+      "isNew": true,
+      "status": "new",
+      "description": "Lightweight protection against leaking PII or financial data."
+    },
+    {
+      "name": "Structured output from LLMs",
+      "ring": "Trial",
+      "quadrant": "Techniques",
+      "isNew": false,
+      "status": "moved in",
+      "description": "Essential for auditable fraud alerts, credit decisions and compliance reports."
+    },
+    {
+      "name": "Model Context Protocol (MCP)",
+      "ring": "Trial",
+      "quadrant": "Platforms",
+      "isNew": false,
+      "status": "moved in",
+      "description": "Standardised and secure way for agents to access tools and data."
+    },
+    {
+      "name": "ClickHouse",
+      "ring": "Adopt",
+      "quadrant": "Tools",
+      "isNew": false,
+      "status": "moved in",
+      "description": "Default real-time analytics engine for CDR and transaction data."
+    },
+    {
+      "name": "Fastify",
+      "ring": "Adopt",
+      "quadrant": "Languages & Frameworks",
+      "isNew": false,
+      "status": "moved in",
+      "description": "High-performance backend framework for customer-facing services."
+    },
+    {
+      "name": "LangGraph",
+      "ring": "Adopt",
+      "quadrant": "Languages & Frameworks",
+      "isNew": false,
+      "status": "moved in",
+      "description": "Orchestration framework for reliable multi-agent systems."
+    },
+    {
+      "name": "vLLM",
+      "ring": "Adopt",
+      "quadrant": "Languages & Frameworks",
+      "isNew": false,
+      "status": "moved in",
+      "description": "Efficient LLM inference serving for internal use cases."
+    },
+    {
+      "name": "AI for code migrations",
+      "ring": "Trial",
+      "quadrant": "Techniques",
+      "isNew": true,
+      "status": "new",
+      "description": "Hybrid approach for safely migrating legacy systems."
+    },
+    {
+      "name": "Self-serve UI prototyping with GenAI",
+      "ring": "Trial",
+      "quadrant": "Techniques",
+      "isNew": true,
+      "status": "new",
+      "description": "Rapid prototyping of mobile money and customer journeys."
+    },
+    {
+      "name": "Delta Sharing",
+      "ring": "Trial",
+      "quadrant": "Platforms",
+      "isNew": true,
+      "status": "new",
+      "description": "Secure live data sharing with partners and regulators."
+    },
+    {
+      "name": "Context engineering",
+      "ring": "Assess",
+      "quadrant": "Techniques",
+      "isNew": true,
+      "status": "new",
+      "description": "Structuring network + customer data for reliable AI results."
+    },
+    {
+      "name": "On Device Information Retrieval",
+      "ring": "Assess",
+      "quadrant": "Techniques",
+      "isNew": true,
+      "status": "new",
+      "description": "Privacy-first edge AI for fintech features."
+    },
+    {
+      "name": "Toxic Flow Analysis for AI",
+      "ring": "Assess",
+      "quadrant": "Techniques",
+      "isNew": true,
+      "status": "new",
+      "description": "Security analysis for agentic systems connecting network and money flows."
+    },
+    {
+      "name": "AI-accelerated shadow IT",
+      "ring": "Hold",
+      "quadrant": "Techniques",
+      "isNew": false,
+      "status": "no change",
+      "description": "High risk in regulated telco-fintech environment."
+    },
+    {
+      "name": "Complacency with AI-generated code",
+      "ring": "Hold",
+      "quadrant": "Techniques",
+      "isNew": false,
+      "status": "no change",
+      "description": "Particularly dangerous where money and network uptime are involved."
+    },
+    {
+      "name": "Naive API-to-MCP conversion",
+      "ring": "Hold",
+      "quadrant": "Techniques",
+      "isNew": true,
+      "status": "new",
+      "description": "Never expose sensitive APIs directly to agents."
+    }
+  ]
+}
